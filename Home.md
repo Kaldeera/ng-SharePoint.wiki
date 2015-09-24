@@ -11,6 +11,7 @@ The examples
 To use ngSharePoint you'll need to include this module as a dependency of your angular app.
 In any page of your SharePoint, include a Content Editor WebPart and put the next code inside.
 
+```html
 	<script src="js/angular.js"></script>
 	<!-- Include the ngSharePoint script -->
 	<script src="js/ng-sharepoint.min.js"></script>
@@ -37,3 +38,4 @@ In any page of your SharePoint, include a Content Editor WebPart and put the nex
 		});
 	}]);
 	</script>
+```
