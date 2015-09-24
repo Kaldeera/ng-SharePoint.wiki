@@ -5,8 +5,6 @@ ngSharePoint aims to facilitate this REST access through a set of angular servic
 
 We strongly recommend learning [Angular](https://angularjs.org). If you want to maximize the capabilities of this module, you must know the main components of Angular and how to use them (controllers, directives, services, promises, etc.).
 
-The examples
-
 ## Usage
 To use ngSharePoint you'll need to include this module as a dependency of your angular app.
 In any page of your SharePoint, include a Content Editor WebPart and put the next code inside.
