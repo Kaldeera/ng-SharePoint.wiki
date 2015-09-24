@@ -1,10 +1,5 @@
-<<<<<<< Updated upstream
-[asdf](http://www.google.com)## Introduction
-Microsoft SharePoint 2013 provides a powerfull {@link https://msdn.microsoft.com/en-us/library/dn593591.aspx REST api} that allows to access to all SharePoint elemements (webs, lists, document libraries, users, etc.)
-=======
 ## Introduction
 Microsoft SharePoint 2013 provides a powerfull [REST api](https://msdn.microsoft.com/en-us/library/dn593591.aspx) that allows to access to all SharePoint elemements (webs, lists, document libraries, users, etc.)
->>>>>>> Stashed changes
 
 ngSharePoint aims to facilitate this REST access through a set of angular services and directives. This library has been developed to support and facilitate the construction of different real projects on SharePoint.
 
