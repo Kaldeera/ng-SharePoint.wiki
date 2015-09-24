@@ -11,29 +11,31 @@ The examples
 To use ngSharePoint you'll need to include this module as a dependency of your angular app.
 In any page of your SharePoint, include a Content Editor WebPart and put the next code inside.
 
-	<script src="js/angular.js"></script>
-	<!-- Include the ngSharePoint script -->
-	<script src="js/ng-sharepoint.min.js"></script>
+```html
+<script src="js/angular.js"></script>
+<!-- Include the ngSharePoint script -->
+<script src="js/ng-sharepoint.min.js"></script>
 
-	<script>
-	// ...and add 'ngSharePoint' as a dependency
-	var myApp = angular.module('myApp', ['ngSharePoint']);
+<script>
+// ...and add 'ngSharePoint' as a dependency
+var myApp = angular.module('myApp', ['ngSharePoint']);
 
-	// ... add a main controller
-	myApp.controller('main', ['$scope', 'SharePoint', function($scope, SharePoint) {
+// ... add a main controller
+myApp.controller('main', ['$scope', 'SharePoint', function($scope, SharePoint) {
 
-		// Get the current web
-		SharePoint.getCurrentWeb().then(function(web) {
+	// Get the current web
+	SharePoint.getCurrentWeb().then(function(web) {
 
-			// Get the announcements list
-			web.getList('Announcements').then(function(list) {
+		// Get the announcements list
+		web.getList('Announcements').then(function(list) {
 
-				// Get items ...
-				list.getListItems().then(function(items) {
+			// Get items ...
+			list.getListItems().then(function(items) {
 
-					$scope.announcements = items;
-				});
+				$scope.announcements = items;
 			});
 		});
-	}]);
-	</script>
+	});
+}]);
+</script>
+```
