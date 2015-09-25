@@ -10,16 +10,29 @@ To use ngSharePoint you'll need to include this module as a dependency of your a
 In any page of your SharePoint, include a Content Editor WebPart and put the next code inside.
 
 ```html
-<script src="js/angular.js"></script>
-<!-- Include the ngSharePoint script -->
-<script src="js/ng-sharepoint.min.js"></script>
+<div ng-app="demoApp" class="ng-scope">
+
+	<div ng-controller="main">
+		<ul>
+			<li ng-repeat="announcement in announcements">
+				<h2>{{announcement.Title}}</h2>
+				<div ng-bind-html="announcement.Body | unsafe"></div>
+			</li>
+		</ul>
+	</div>	
+
+</div>
+
+<!-- Include angular and ngSharePoint files -->
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.6/angular.min.js"></script>
+<script src="/app/libs/ng-sharepoint.js"></script>
 
 <script>
-// ...and add 'ngSharePoint' as a dependency
-var myApp = angular.module('myApp', ['ngSharePoint']);
+// Create a demoApp and include 'ngSharePoint' as a dependency
+var demoApp = angular.module('demoApp', ['ngSharePoint']);
 
-// ... add a main controller
-myApp.controller('main', ['$scope', 'SharePoint', function($scope, SharePoint) {
+// ... add a main controller and inject SharePoint service
+demoApp.controller('main', ['$scope', 'SharePoint', function($scope, SharePoint) {
 
 	// Get the current web
 	SharePoint.getCurrentWeb().then(function(web) {
