@@ -31,7 +31,9 @@ A set of services that provides high-level functionality for access to SharePoin
 
 When specific instances of any of these proxy objects are created, they will be configured automatically to point to the specific REST API url for the object that represents. For example, if you instantiate an SPWeb object with a specific url:
 
-    var web = new SPWeb(‘/foo-website’);
+````javascript
+var web = new SPWeb(‘/foo-website’);
+````
 
 Internally the service is configured with a pointer to the corresponding REST API. In this case: http://foo-website/_api/web.
 
@@ -39,16 +41,16 @@ Next, when you call methods of this object, internally the object uses this API 
 
 Continuing with previous example:
 
-```javascript
-    var web = new SPWeb('/foo-website');
-	web.getRootFolder().then(function(folder) {
-		// ...
-	});
-```
+````javascript
+var web = new SPWeb('/foo-website');
+web.getRootFolder().then(function(folder) {
+	// ...
+});
+````
 
 The method `getRootFolder` causes a call to the server API to the url:
 
-    http://foo-website/_api/web/rootfolder
+	http://foo-website/_api/web/rootfolder
 
 and returns a object of type [`SPFolder`](http://kaldeera.github.io/ng-SharePoint/docs/#/api/ngSharePoint.SPFolder) initialized with the API url:
 
