@@ -39,10 +39,12 @@ Next, when you call methods of this object, internally the object uses this API 
 
 Continuing with previous example:
 
+```javascript
     var web = new SPWeb('/foo-website');
 	web.getRootFolder().then(function(folder) {
 		// ...
 	});
+```
 
 The method `getRootFolder` causes a call to the server API to the url:
 
