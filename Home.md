@@ -25,7 +25,7 @@ In any page of your SharePoint, include a Content Editor WebPart and put the nex
 
 <!-- Include angular and ngSharePoint files -->
 <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.6/angular.min.js"></script>
-<script src="/app/libs/ng-sharepoint.js"></script>
+<script src="/<path to your lib folder>/ng-sharepoint.js"></script>
 
 <script>
 // Create a demoApp and include 'ngSharePoint' as a dependency
