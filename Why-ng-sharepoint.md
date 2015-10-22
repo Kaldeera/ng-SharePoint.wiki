@@ -23,8 +23,6 @@ This library pretends:
  - Facilitate future SharePoint migrations. Our applications simply must be copied to the new environments and with minimal adaptations will continue running properly.
  - Allow to create modern UI's and good user experiences that improve standard SharePoint UX/UI.
 
-Gif animated with a UI sample
-
 ##Architecture
 Mainly, ng-SharePoint consists of a set of services that facilitate our access to the [SharePoint REST api](https://msdn.microsoft.com/en-us/library/office/jj860569.aspx), and a set of directives that allow us to create advanced forms to display and edit SharePoint list items.
 
