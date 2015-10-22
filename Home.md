@@ -1,5 +1,5 @@
 ## Introduction
-Microsoft SharePoint 2013 provides a powerfull [REST api](https://msdn.microsoft.com/en-us/library/dn593591.aspx) that allows to access to all SharePoint elemements (webs, lists, document libraries, users, etc.)
+Microsoft SharePoint 2013 provides a powerful [REST api](https://msdn.microsoft.com/en-us/library/dn593591.aspx) that allows to access to all SharePoint elements (webs, lists, document libraries, users, etc.)
 
 ngSharePoint aims to facilitate this REST access through a set of angular services and directives. This library has been developed to support and facilitate the construction of different real projects on SharePoint.
 
