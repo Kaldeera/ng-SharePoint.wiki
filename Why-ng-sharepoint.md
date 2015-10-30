@@ -21,6 +21,6 @@ This library pretends:
  - Facilitate future SharePoint migrations. Our applications simply must be copied to the new environments and with minimal adaptations will continue running properly.
  - Allow to create modern UI's and good user experiences that improve standard SharePoint UX/UI.
 
-**Sample UI developed with ng-SharePoint**
+**Responsive UI developed with ng-SharePoint**
 
 ![UI sample](https://raw.githubusercontent.com/wiki/Kaldeera/ng-SharePoint/images/uisample.gif)
