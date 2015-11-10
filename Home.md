@@ -1,13 +1,13 @@
 ## Introduction
-Microsoft SharePoint 2013 provides a powerful [REST api](https://msdn.microsoft.com/en-us/library/dn593591.aspx) that allows to access to all SharePoint elements (webs, lists, document libraries, users, etc.)
+Microsoft SharePoint 2013 provides a powerful [REST api](https://msdn.microsoft.com/en-us/library/dn593591.aspx) that provides access to all SharePoint elements (webs, lists, document libraries, users, etc.)
 
-ngSharePoint aims to facilitate this REST access through a set of angular services and directives. This library has been developed to support and facilitate the construction of different real projects on SharePoint.
+ngSharePoint aims to facilitate this REST access through a set of Angular services and directives. This library has been developed to support and facilitate the construction of amazing projects on SharePoint.
 
-We strongly recommend learning [Angular](https://angularjs.org). If you want to maximize the capabilities of this module, you must know the main components of Angular and how to use them (controllers, directives, services, promises, etc.).
+We strongly recommend learning [Angular](https://angularjs.org). If you want to maximize the capabilities of this module, you need to know the main components of Angular and how to use them (controllers, directives, services, promises, etc.).
 
 ## Usage
 To use ngSharePoint you'll need to include this module as a dependency of your angular app.
-In any page of your SharePoint, include a Content Editor WebPart and put the next code inside.
+In any page of your SharePoint, include a Content Editor WebPart and enter the following code.
 
 ```html
 <div ng-app="demoApp" class="ng-scope">
