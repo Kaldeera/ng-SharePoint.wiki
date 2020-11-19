@@ -4,7 +4,7 @@ With all of these improvements, [Microsoft has been recommending the use of clie
 
 This development model is widely spread and has been adopted by the community for the development of web and mobile applications. Thanks to that, there is an extensive list of open source libraries and frameworks that can be used to develop our applications.
 
-##Why ng-SharePoint
+### Why ng-SharePoint
 ng-SharePoint is developed with [AngularJS](https://angularjs.org/) and its ultimate goal is to simplify and make it easier to develop client-side applications over the SharePoint platform.
 
 This library pretends:
